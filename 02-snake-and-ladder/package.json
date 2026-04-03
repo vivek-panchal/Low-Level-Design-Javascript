@@ -1,0 +1,10 @@
+{
+  "name": "lld-snake-and-ladder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Simple Snake and Ladder LLD (multi-file)",
+  "scripts": {
+    "start": "node index.js"
+  }
+}

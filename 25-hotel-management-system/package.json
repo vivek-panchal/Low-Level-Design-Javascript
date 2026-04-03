@@ -1,0 +1,11 @@
+{
+  "name": "lld-hotel-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD hotel: rooms, reservations, check-in/out, Strategy payments, reporting",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

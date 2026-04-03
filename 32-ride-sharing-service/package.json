@@ -1,0 +1,11 @@
+{
+  "name": "lld-ride-sharing-service",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD Uber-like: passengers, drivers, match, fare, ride lifecycle",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

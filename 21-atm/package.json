@@ -1,0 +1,11 @@
+{
+  "name": "lld-atm",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD ATM: state pattern, bank service, chain-of-responsibility cash dispenser",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "lld-tic-tac-toe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Simple Tic Tac Toe LLD (multi-file, LeetCode-style)",
+  "scripts": {
+    "start": "node index.js"
+  }
+}

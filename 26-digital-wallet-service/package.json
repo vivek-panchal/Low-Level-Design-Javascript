@@ -1,0 +1,11 @@
+{
+  "name": "lld-digital-wallet-service",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD wallet: multi-currency accounts, FX convert, transfers, payment methods",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

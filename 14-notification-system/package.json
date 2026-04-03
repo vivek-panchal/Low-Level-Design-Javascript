@@ -1,0 +1,11 @@
+{
+  "name": "lld-notification-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-client notification LLD: strategy + composite delivery per severity",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

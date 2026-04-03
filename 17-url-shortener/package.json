@@ -1,0 +1,11 @@
+{
+  "name": "lld-url-shortener",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TinyURL-style shortener: Base62 codes, counter, in-memory map",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

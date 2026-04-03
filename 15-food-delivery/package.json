@@ -1,0 +1,11 @@
+{
+  "name": "lld-food-delivery",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Swiggy/Zomato-style food delivery LLD: order, prep, match rider, delivery fee",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

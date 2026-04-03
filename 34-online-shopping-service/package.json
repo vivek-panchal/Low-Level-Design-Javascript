@@ -1,0 +1,11 @@
+{
+  "name": "lld-online-shopping-service",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD Amazon-like: catalog, cart, checkout, orders",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

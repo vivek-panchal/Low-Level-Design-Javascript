@@ -1,0 +1,8 @@
+export const NotificationType = Object.freeze({
+  FRIEND_REQUEST: 'FRIEND_REQUEST',
+  FRIEND_REQUEST_ACCEPTED: 'FRIEND_REQUEST_ACCEPTED',
+  POST: 'POST',
+  LIKE: 'LIKE',
+  COMMENT: 'COMMENT'
+});
+

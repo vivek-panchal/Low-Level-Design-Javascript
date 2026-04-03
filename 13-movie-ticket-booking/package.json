@@ -1,0 +1,11 @@
+{
+  "name": "lld-movie-ticket-booking",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BookMyShow-style movie ticket booking LLD + terminal demo",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

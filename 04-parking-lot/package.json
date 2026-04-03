@@ -1,0 +1,11 @@
+{
+  "name": "lld-parking-lot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Parking lot LLD (multi-file, interview-style)",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

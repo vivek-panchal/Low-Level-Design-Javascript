@@ -1,0 +1,11 @@
+{
+  "name": "lld-traffic-signal-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Traffic signal LLD (state + controller) + CLI + demo",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "lld-task-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Task management LLD (singleton + strategy) + CLI",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

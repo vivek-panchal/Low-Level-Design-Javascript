@@ -1,0 +1,11 @@
+{
+  "name": "lld-online-auction-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD online auction: listings, bids, notifications, close/winner",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

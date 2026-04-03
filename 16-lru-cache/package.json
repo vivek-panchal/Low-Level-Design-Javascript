@@ -1,0 +1,11 @@
+{
+  "name": "lld-lru-cache",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LRU cache: HashMap + doubly linked list, O(1) get/put",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

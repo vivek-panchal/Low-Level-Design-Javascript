@@ -1,0 +1,11 @@
+{
+  "name": "lld-library-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD library: catalog, members, loans, limits, search",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

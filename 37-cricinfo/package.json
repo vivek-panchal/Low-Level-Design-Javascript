@@ -1,0 +1,11 @@
+{
+  "name": "lld-cricinfo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD Cricinfo-style: matches, scorecards, live balls",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

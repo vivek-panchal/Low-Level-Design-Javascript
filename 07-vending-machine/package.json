@@ -1,0 +1,11 @@
+{
+  "name": "lld-vending-machine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Vending machine LLD (state + singleton) + terminal UI",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

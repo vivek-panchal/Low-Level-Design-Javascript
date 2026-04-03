@@ -1,0 +1,11 @@
+{
+  "name": "lld-airline-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD airline: flights, seats, bookings, cancel/refund, passenger baggage",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

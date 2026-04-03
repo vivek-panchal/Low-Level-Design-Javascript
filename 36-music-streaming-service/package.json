@@ -1,0 +1,11 @@
+{
+  "name": "lld-music-streaming-service",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD Spotify-like: library, playlists, player, recommendations",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

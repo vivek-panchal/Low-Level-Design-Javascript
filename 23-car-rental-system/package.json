@@ -1,0 +1,11 @@
+{
+  "name": "lld-car-rental-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD car rental: inventory, date overlap, reservations, Strategy payment processors",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

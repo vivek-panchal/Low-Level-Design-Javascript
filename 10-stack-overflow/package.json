@@ -1,0 +1,11 @@
+{
+  "name": "lld-stack-overflow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Stack Overflow style Q&A LLD + CLI",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

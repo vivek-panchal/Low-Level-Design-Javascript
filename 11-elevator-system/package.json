@@ -1,0 +1,11 @@
+{
+  "name": "lld-elevator-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Elevator system LLD + terminal simulation",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

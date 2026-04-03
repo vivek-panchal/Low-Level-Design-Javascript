@@ -1,0 +1,10 @@
+{
+  "name": "lld-minesweeper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Simple Minesweeper LLD + terminal UI",
+  "scripts": {
+    "start": "node index.js"
+  }
+}

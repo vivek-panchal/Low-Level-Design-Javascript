@@ -1,0 +1,11 @@
+{
+  "name": "lld-rate-limiter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD rate limiter: fixed window, sliding window, token bucket, leaky bucket + factory",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

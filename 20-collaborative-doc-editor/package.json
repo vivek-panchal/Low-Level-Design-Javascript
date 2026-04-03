@@ -1,0 +1,11 @@
+{
+  "name": "lld-collaborative-doc-editor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD collaborative doc: OT-style transforms, sequencing, presence, revisions, in-process realtime fan-out",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

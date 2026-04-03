@@ -1,0 +1,11 @@
+{
+  "name": "lld-restaurant-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD restaurant: menu, orders, reservations, payments, staff, inventory, reports",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

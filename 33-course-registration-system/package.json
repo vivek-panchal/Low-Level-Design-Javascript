@@ -1,0 +1,11 @@
+{
+  "name": "lld-course-registration-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD university registration: capacity, search, enroll",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

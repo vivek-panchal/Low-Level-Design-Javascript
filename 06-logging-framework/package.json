@@ -1,0 +1,11 @@
+{
+  "name": "lld-logging-framework",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Logging framework LLD + terminal UI",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

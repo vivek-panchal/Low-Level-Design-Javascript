@@ -1,0 +1,11 @@
+{
+  "name": "lld-chess-game",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD chess: board, legal moves, check, checkmate, stalemate",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "lld-social-networking-service",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Facebook/Instagram-style social media LLD with feed, friends, likes, comments, notifications",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

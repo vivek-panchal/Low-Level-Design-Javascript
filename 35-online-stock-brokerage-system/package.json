@@ -1,0 +1,11 @@
+{
+  "name": "lld-online-stock-brokerage-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD brokerage: accounts, quotes, buy/sell orders, portfolio",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

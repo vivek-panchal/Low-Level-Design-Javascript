@@ -1,0 +1,11 @@
+{
+  "name": "lld-splitwise",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Splitwise-style expense sharing LLD + terminal demo",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}

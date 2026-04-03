@@ -1,0 +1,11 @@
+{
+  "name": "lld-concert-ticket-booking-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLD concert tickets: search, seat booking, waitlist, confirmations",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node demo.mjs"
+  }
+}
